@@ -911,6 +911,7 @@ async fn check_update(app: AppHandle) -> Result<serde_json::Value, String> {
 fn main() {
     tauri::Builder::default()
         .plugin(tauri_plugin_dialog::init())
+        .plugin(tauri_plugin_updater::Builder::new().build())
         .setup(|app| {
             use tauri::tray::TrayIconBuilder;
             let _ = TrayIconBuilder::new()
