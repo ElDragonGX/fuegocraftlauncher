@@ -45,7 +45,7 @@
   "plugins": {
     "updater": {
       "active": true,
-      "endpoints": ["https://github.com/mrfel/fuegocraftlauncher/releases/latest"],
+      "endpoints": ["https://github.com/ElDragonGX/fuegocraftlauncher/releases/latest"],
       "pubkey": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO/cyImpl3oO+7k3c6U0Nsdco6Ttw11UHUR5pniGlkH6 jasonfs@ElDragonGX"
     }
   }
