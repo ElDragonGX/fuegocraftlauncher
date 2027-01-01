@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "FuegoCraft",
+  "version": "1.0.0-beta.1",
+  "identifier": "net.fuegocraft.launcher",
+  "build": { "frontendDist": "../src" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "FuegoCraft Launcher",
+        "width": 1100,
+        "height": 680,
+        "minWidth": 760,
+        "minHeight": 520,
+        "resizable": true,
+        "decorations": false,
+        "center": true,
+        "additionalBrowserArgs": "--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --disable-extensions --disable-plugins --disable-default-apps --disable-background-networking --disable-sync --disable-translate --disable-component-update --no-first-run --no-default-browser-check --disable-hang-monitor --disable-prompt-on-repost --disable-client-side-phishing-detection --disable-domain-reliability --disable-features=CalculateNativeWinOcclusion --user-agent=FuegoCraftLauncher/1.0"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src 'self' ipc: http://ipc.localhost https:",
+      "dangerousDisableAssetCspModification": ["style-src"]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "resources": ["mod/fuegocraftlauncher.jar"],
+    "publisher": "FuegoCraft Network",
+    "shortDescription": "Launcher oficial de FuegoCraft Network",
+    "icon": ["icons/icon.ico"],
+    "createUpdaterArtifacts": true,
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["Spanish"],
+        "displayLanguageSelector": false,
+        "installerIcon": "icons/icon.ico"
+      }
+    }
+  },
+  "plugins": {
+    "updater": {
+      "active": true,
+      "endpoints": ["https://github.com/ElDragonGX/fuegocraftlauncher/releases/latest"],
+      "pubkey": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO/cyImpl3oO+7k3c6U0Nsdco6Ttw11UHUR5pniGlkH6 jasonfs@ElDragonGX"
+    }
+  }
+}
