@@ -46,7 +46,7 @@
     "updater": {
       "active": true,
       "endpoints": ["https://github.com/ElDragonGX/fuegocraftlauncher/releases/latest"],
-      "pubkey": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO/cyImpl3oO+7k3c6U0Nsdco6Ttw11UHUR5pniGlkH6 jasonfs@ElDragonGX"
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDhFNTNDRDJBMjI5MTVFRTYKUldUbVhwRWlLczFUampBb0c0SXQvc3NtVldyQWNWUHRMdGozTmdJM043SlpoZHlIL2ZBZU5HRFMK"
     }
   }
 }
